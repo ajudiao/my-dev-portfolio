@@ -1,69 +1,81 @@
-import { motion } from 'framer-motion'
-import { useState } from 'react'
-import ProjectCard from '../components/ProjectCard'
-import websitecfitel from '../assets/projects-img/websitecfitel.png'
-import redstore from '../assets/projects-img/redstore.png'
-import bengafood from '../assets/projects-img/bengafood.png'
-import appPomodoro from '../assets/projects-img/app-pomodoro.png'
-
+import { motion } from "framer-motion";
+import { useState } from "react";
+import ProjectCard from "../components/ProjectCard";
+import websitecfitel from "../assets/projects-img/websitecfitel.png";
+import redstore from "../assets/projects-img/redstore.png";
+import achadosluanda from "../assets/projects-img/achadosluanda.png";
+import appPomodoro from "../assets/projects-img/app-pomodoro.png";
 
 function Projects() {
-  const [selectedCategory, setSelectedCategory] = useState('all')
+  const [selectedCategory, setSelectedCategory] = useState("all");
 
   const projects = [
     {
       id: 1,
-      title: 'Website CFITEL',
-      description: 'Website institucional desenvolvido para o CFITEL — Centro de Formação dedicado ao desenvolvimento profissional e técnico de estudantes e trabalhadores.',
+      title: "Website CFITEL",
+      description:
+        "Website institucional desenvolvido para o CFITEL — Centro de Formação dedicado ao desenvolvimento profissional e técnico de estudantes e trabalhadores.",
       image: websitecfitel,
-      technologies: ['HTML', 'CSS', 'JS'],
-      category: 'frontend',
-      github: 'https://github.com/ajudiao/website-cfitel',
-      demo: 'https://ajudiao.github.io/website-cfitel/',
+      technologies: ["HTML", "CSS", "JS"],
+      category: "frontend",
+      github: "https://github.com/ajudiao/website-cfitel",
+      demo: "https://ajudiao.github.io/website-cfitel/",
     },
     {
       id: 2,
-      title: 'App Pomodoro',
-      description: 'A aplicação ajuda a organizar o tempo de estudo ou trabalho utilizando a técnica Pomodoro, com interface limpa e responsiva.',
+      title: "App Pomodoro",
+      description:
+        "A aplicação ajuda a organizar o tempo de estudo ou trabalho utilizando a técnica Pomodoro, com interface limpa e responsiva.",
       image: appPomodoro,
-      technologies: ['React', 'Styled Components', 'TypeScript'],
-      category: 'frontend',
-      github: 'https://github.com/ajudiao/app-pomodoro',
-      demo: 'https://app-pomodoro-brown.vercel.app/',
+      technologies: ["React", "Styled Components", "TypeScript"],
+      category: "frontend",
+      github: "https://github.com/ajudiao/app-pomodoro",
+      demo: "https://app-pomodoro-brown.vercel.app/",
     },
     {
       id: 3,
-      title: 'RedStore UI',
-      description: 'Este projeto consiste no desenvolvimento da interface de um website de e-commerce, utilizando apenas HTML, CSS e JavaScript.',
+      title: "RedStore UI",
+      description:
+        "Este projeto consiste no desenvolvimento da interface de um website de e-commerce, utilizando apenas HTML, CSS e JavaScript.",
       image: redstore,
-      technologies: ['HTML', 'CSS', 'JS'],
-      category: 'frontend',
-      github: 'https://github.com/ajudiao/redstore-ecommerce-ui',
-      demo: 'https://ajudiao.github.io/redstore-ecommerce-ui/',
+      technologies: ["HTML", "CSS", "JS"],
+      category: "frontend",
+      github: "https://github.com/ajudiao/redstore-ecommerce-ui",
+      demo: "https://ajudiao.github.io/redstore-ecommerce-ui/",
     },
     {
       id: 4,
-      title: 'BengaFood',
-      description: 'Website de um estabelecimento de fast food desenvolvido com React JS e Tailwind CSS, permitindo visualizar produtos como hambúrgueres, pizzas, cachorros e refeições de forma moderna e responsiva.',
-      image: bengafood, // certifica-te que importaste a imagem
-      technologies: ['React', 'JavaScript', 'Tailwind CSS'],
-      category: 'frontend',
-      github: 'https://github.com/ajudiao/benga-food-website', // troca pelo teu link real
-      demo: 'https://benga-food-website.vercel.app/', // ou outro deploy que estiveres a usar
+      title: "Achados Luanda",
+      description:
+        "Uma plataforma comunitária para registar, procurar e devolver objectos perdidos em Luanda. Permite publicar ocorrências de objectos perdidos, encontrados e avisos, com sugestões automáticas de correspondências, favoritos, notificações, mensagens entre utilizadores e painel administrativo para moderação.",
+      image: achadosluanda,
+      technologies: [
+        "React",
+        "TypeScript",
+        "TanStack Start",
+        "TanStack Router",
+        "Vite",
+        "Tailwind CSS",
+        "Radix UI",
+        "Lucide",
+      ],
+      category: "fullstack",
+      github: "https://github.com/ajudiao/lost-found-luanda",
+      demo: "https://lost-found-luanda.vercel.app/",
     },
-  ]
+  ];
 
   const categories = [
-    { id: 'all', label: 'Todos' },
-    { id: 'frontend', label: 'Front-end' },
-    { id: 'backend', label: 'Back-end' },
-    { id: 'fullstack', label: 'Full-stack' },
-  ]
+    { id: "all", label: "Todos" },
+    { id: "frontend", label: "Front-end" },
+    { id: "backend", label: "Back-end" },
+    { id: "fullstack", label: "Full-stack" },
+  ];
 
   const filteredProjects =
-    selectedCategory === 'all'
+    selectedCategory === "all"
       ? projects
-      : projects.filter((p) => p.category === selectedCategory)
+      : projects.filter((p) => p.category === selectedCategory);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -73,7 +85,7 @@ function Projects() {
         staggerChildren: 0.1,
       },
     },
-  }
+  };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -82,7 +94,7 @@ function Projects() {
       y: 0,
       transition: { duration: 0.6 },
     },
-  }
+  };
 
   return (
     <div className="pt-32 pb-20 px-4 md:px-8 min-h-screen">
@@ -98,8 +110,9 @@ function Projects() {
             Meus <span className="text-gradient">Projetos</span>
           </h1>
           <p className="text-lg text-gray-400 max-w-2xl mx-auto">
-            Aqui você pode ver uma seleção dos meus projetos mais recentes e interessantes.
-            Cada projeto reflete meu compromisso com qualidade, inovação e excelência.
+            Aqui você pode ver uma seleção dos meus projetos mais recentes e
+            interessantes. Cada projeto reflete meu compromisso com qualidade,
+            inovação e excelência.
           </p>
         </motion.div>
 
@@ -114,10 +127,11 @@ function Projects() {
             <button
               key={category.id}
               onClick={() => setSelectedCategory(category.id)}
-              className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${selectedCategory === category.id
-                  ? 'bg-gradient-to-r from-primary to-secondary text-dark-900'
-                  : 'bg-dark-700 text-gray-300 border border-primary/20 hover:border-primary hover:text-primary'
-                }`}
+              className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${
+                selectedCategory === category.id
+                  ? "bg-gradient-to-r from-primary to-secondary text-dark-900"
+                  : "bg-dark-700 text-gray-300 border border-primary/20 hover:border-primary hover:text-primary"
+              }`}
             >
               {category.label}
             </button>
@@ -154,7 +168,7 @@ function Projects() {
         )}
       </div>
     </div>
-  )
+  );
 }
 
-export default Projects
+export default Projects;
