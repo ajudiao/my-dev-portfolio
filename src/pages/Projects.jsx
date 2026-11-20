@@ -61,6 +61,16 @@ function Projects() {
       github: "https://github.com/ajudiao/lost-found-luanda",
       demo: "https://lost-found-luanda.vercel.app/",
     },
+    {
+      id: 5,
+      title: "MwangoleShop",
+      description:
+        "Uma aplicação de e-commerce moderna, construída para oferecer uma experiência completa de compra, desde a navegação pelos produtos até ao checkout, rastreamento de pedidos e gestão de entregas.",
+      technologies: ["E-commerce"],
+      category: "fullstack",
+      github: "https://github.com/ajudiao/MwangoleShop",
+      demo: "https://mwangole-shop.vercel.app/",
+    },
   ];
 
   const categories = [

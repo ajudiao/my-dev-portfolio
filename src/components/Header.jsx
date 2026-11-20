@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Menu, X } from 'lucide-react'
+import { Download, Menu, X } from 'lucide-react'
+import cv from '../cv/Andre_Judiao_CV.pdf'
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -19,7 +20,7 @@ function Header() {
       <nav className="max-w-6xl mx-auto px-4 md:px-8 py-4 flex justify-between items-center">
         {/* Logo */}
         <Link to="/" className="text-xl font-bold text-gradient">
-          Ander.Dev
+          @nder.dev
         </Link>
 
         {/* Menu Desktop */}
@@ -36,6 +37,15 @@ function Header() {
             </li>
           ))}
         </ul>
+
+        <a
+          href={cv}
+          download="Andre_Judiao_CV.pdf"
+          className="hidden md:inline-flex btn btn-primary py-2 px-4 text-sm"
+        >
+          <Download size={16} />
+          Baixar currículo
+        </a>
 
         {/* Menu Mobile Button */}
         <button
@@ -62,6 +72,17 @@ function Header() {
                 </Link>
               </li>
             ))}
+            <li>
+              <a
+                href={cv}
+                download="Andre_Judiao_CV.pdf"
+                onClick={() => setIsOpen(false)}
+                className="inline-flex items-center gap-2 text-primary hover:text-secondary transition-colors duration-300"
+              >
+                <Download size={18} />
+                Baixar currículo
+              </a>
+            </li>
           </ul>
         </div>
       )}

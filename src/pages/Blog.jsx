@@ -34,6 +34,15 @@ function Blog() {
       image: segurancaDeApiPraticas,
       readTime: '12 min',
     },
+    {
+      id: 4,
+      title: 'Microserviços: benefícios, desafios e quando usar',
+      excerpt: 'Conheça os princípios dos microserviços e saiba como decidir se essa arquitetura faz sentido para o seu produto.',
+      date: '20 de Novembro, 2026',
+      category: 'Back-end',
+      image: segurancaDeApiPraticas,
+      readTime: '8 min',
+    },
   ]
 
   const containerVariants = {

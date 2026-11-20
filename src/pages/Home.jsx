@@ -1,28 +1,28 @@
-import { motion } from 'framer-motion'
-import { Link } from 'react-router-dom'
-import { ArrowRight, Code2, Zap, Users } from 'lucide-react'
-import ParticleBackground from '../components/ParticleBackground'
-import TechStack from '../components/TechStack'
-import andre from '../assets/andre.jpg'
+import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+import { ArrowRight, Code2, Zap, Users } from "lucide-react";
+import ParticleBackground from "../components/ParticleBackground";
+import TechStack from "../components/TechStack";
+import andre from "../assets/andre.jpg";
 
 function Home() {
   const features = [
     {
       icon: <Code2 size={32} />,
-      title: 'Código Limpo',
-      description: 'Escrevo código limpo, bem estruturado e fácil de manter.',
+      title: "Código Limpo",
+      description: "Escrevo código limpo, bem estruturado e fácil de manter.",
     },
     {
       icon: <Zap size={32} />,
-      title: 'Performance',
-      description: 'Otimizo aplicações para melhor desempenho e velocidade.',
+      title: "Performance",
+      description: "Otimizo aplicações para melhor desempenho e velocidade.",
     },
     {
       icon: <Users size={32} />,
-      title: 'Colaboração',
-      description: 'Trabalho bem em equipe e adepto às metodologias ágeis.',
+      title: "Colaboração",
+      description: "Trabalho bem em equipe e adepto às metodologias ágeis.",
     },
-  ]
+  ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -32,7 +32,7 @@ function Home() {
         staggerChildren: 0.2,
       },
     },
-  }
+  };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -41,7 +41,7 @@ function Home() {
       y: 0,
       transition: { duration: 0.8 },
     },
-  }
+  };
 
   return (
     <div>
@@ -67,14 +67,16 @@ function Home() {
               className="text-xl md:text-2xl text-gray-300 mb-4"
               variants={itemVariants}
             >
-              (Ander.Dev)
+              (@nder.dev)
             </motion.p>
 
             <motion.p
               className="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto"
               variants={itemVariants}
             >
-              Desenvolvedor <span className="highlight">Full Stack</span> com experiência sólida em <span className="highlight">Front-end</span>
+              <span className="highlight">Web Developer Full Stack</span> com
+              foco em criar experiências digitais intuitivas e aplicações
+              completas.
             </motion.p>
 
             <motion.div
@@ -121,17 +123,29 @@ function Home() {
             </motion.div>
 
             {/* About Content */}
+
             <div className="space-y-6 text-gray-300">
               <p>
-                Sou um desenvolvedor <strong>full stack</strong>, com foco em <strong>front-end</strong> e experiência sólida em <strong>back-end</strong>. Adoro criar interfaces elegantes e funcionais, enquanto aplico meu conhecimento de servidor para construir aplicações completas e bem estruturadas.
+                Sou <strong>Web Developer</strong>, com maior afinidade pelo
+                <strong> front-end</strong>, mas com uma visão que vai além da
+                interface. Gosto de compreender como cada parte de uma aplicação
+                funciona, desde a experiência visual até à lógica que acontece
+                no servidor.
               </p>
 
               <p>
-                Como um verdadeiro <strong>nerd/geek</strong>, adoro explorar novas tecnologias, enfrentar desafios complexos e criar soluções criativas que combinem estética, usabilidade e performance. Acredito que código limpo e bem estruturado é a base de qualquer projeto de sucesso.
+                Tenho uma curiosidade natural por tecnologia e gosto de perceber
+                o que existe por detrás das ferramentas que utilizamos. Explorar
+                novas abordagens, experimentar ideias e resolver problemas fazem
+                parte da forma como encaro o desenvolvimento.
               </p>
 
               <p>
-                Minha jornada começou com curiosidade sobre como as coisas funcionam "por trás dos panos", e hoje transformo ideias em experiências digitais envolventes através do código.
+                Não acredito que dominar uma tecnologia seja o destino final.
+                Para mim, ser desenvolvedor é estar sempre disposto a aprender,
+                questionar o que já sabe e encontrar formas melhores de
+                construir. Ainda tenho muito para descobrir e é exatamente isso
+                que me motiva a continuar.
               </p>
 
               <Link to="/contato" className="inline-block btn btn-primary mt-6">
@@ -175,9 +189,7 @@ function Home() {
                 <h3 className="text-xl font-semibold text-white mb-3">
                   {feature.title}
                 </h3>
-                <p className="text-gray-400">
-                  {feature.description}
-                </p>
+                <p className="text-gray-400">{feature.description}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -214,7 +226,8 @@ function Home() {
             Pronto para o próximo projeto?
           </h2>
           <p className="text-lg text-gray-300 mb-8">
-            Entre em contato comigo e vamos transformar suas ideias em realidade.
+            Entre em contato comigo e vamos transformar suas ideias em
+            realidade.
           </p>
           <Link to="/contato" className="btn btn-primary">
             Vamos Começar
@@ -223,7 +236,7 @@ function Home() {
         </motion.div>
       </section>
     </div>
-  )
+  );
 }
 
-export default Home
+export default Home;

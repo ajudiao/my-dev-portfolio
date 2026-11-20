@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Github, ExternalLink } from 'lucide-react'
+import { Github, ExternalLink, ShoppingBag } from 'lucide-react'
 
 function ProjectCard({ project }) {
   return (
@@ -9,13 +9,20 @@ function ProjectCard({ project }) {
     >
       {/* Project Image */}
       <div className="relative overflow-hidden h-48 bg-dark-600">
-        <motion.img
-          src={project.image}
-          alt={project.title}
-          className="w-full h-full object-cover"
-          whileHover={{ scale: 1.1 }}
-          transition={{ duration: 0.3 }}
-        />
+        {project.image ? (
+          <motion.img
+            src={project.image}
+            alt={project.title}
+            className="w-full h-full object-cover"
+            whileHover={{ scale: 1.1 }}
+            transition={{ duration: 0.3 }}
+          />
+        ) : (
+          <div className="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-primary/20 via-dark-700 to-secondary/20 text-primary">
+            <ShoppingBag size={40} aria-hidden="true" />
+            <span className="text-xl font-bold tracking-wide">{project.title}</span>
+          </div>
+        )}
       </div>
 
       {/* Project Content */}

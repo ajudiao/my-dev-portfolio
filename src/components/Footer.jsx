@@ -15,7 +15,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <h3 className="text-xl font-bold text-gradient mb-4">Ander.Dev</h3>
+            <h3 className="text-xl font-bold text-gradient mb-4">@nder.dev</h3>
             <p className="text-gray-400 mb-6">
               Desenvolvedor Web apaixonado por criar soluções inovadoras e elegantes.
             </p>
@@ -84,7 +84,7 @@ function Footer() {
         {/* Divider */}
         <div className="border-t border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-gray-400 text-center md:text-left">
-            © {currentYear} Ander.Dev. Todos os direitos reservados.
+            © {currentYear} @nder.dev. Todos os direitos reservados.
           </p>
           <button
             onClick={scrollToTop}

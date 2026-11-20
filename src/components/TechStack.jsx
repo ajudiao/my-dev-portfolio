@@ -19,6 +19,14 @@ const TechStack = () => {
       logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg',
     },
     {
+      name: 'Fastify',
+      logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg',
+    },
+    {
+      name: 'NestJS',
+      logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg',
+    },
+    {
       name: 'PHP',
       logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg',
     },
@@ -37,6 +45,10 @@ const TechStack = () => {
     {
       name: 'Git',
       logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg',
+    },
+    {
+      name: 'Docker',
+      logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
     },
     {
       name: 'API REST',

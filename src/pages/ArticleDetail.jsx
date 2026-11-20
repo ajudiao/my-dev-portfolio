@@ -107,6 +107,49 @@ function ArticleDetail() {
         <p>Implementar boas práticas de segurança é essencial para proteger seus usuários e dados.</p>
       `,
     },
+    {
+      id: 4,
+      title: 'Microserviços: benefícios, desafios e quando usar',
+      excerpt: 'Conheça os princípios dos microserviços e saiba como decidir se essa arquitetura faz sentido para o seu produto.',
+      date: '20 de Novembro, 2026',
+      category: 'Back-end',
+      author: 'André Judião',
+      image: segurancaDeApiPraticas,
+      readTime: '8 min',
+      content: `
+        <h2>O que são microserviços?</h2>
+        <p>Microserviços são uma forma de organizar uma aplicação como um conjunto de serviços pequenos e independentes. Cada serviço é responsável por uma capacidade do negócio, como catálogo, pagamentos ou entregas, e comunica-se com os restantes através de contratos bem definidos.</p>
+
+        <h3>Microserviços ou monólito?</h3>
+        <p>Num monólito, as funcionalidades são desenvolvidas e publicadas como uma única aplicação. Esta abordagem costuma ser mais simples para começar, testar e colocar no ar. Microserviços podem facilitar a evolução independente de partes do sistema, mas acrescentam trabalho de infraestrutura, comunicação e operação.</p>
+        <p>Por isso, microserviços não são automaticamente melhores. Uma aplicação monolítica bem organizada pode ser a escolha certa durante muito tempo, especialmente quando a equipa e o produto ainda estão a descobrir os seus requisitos.</p>
+
+        <h3>Vantagens e desafios</h3>
+        <ul>
+          <li>Permitem publicar e escalar serviços de forma independente.</li>
+          <li>Facilitam a divisão de responsabilidades entre equipas.</li>
+          <li>Introduzem falhas de rede, latência e novas necessidades de monitorização.</li>
+          <li>Exigem atenção à consistência de dados, segurança e versionamento de contratos.</li>
+          <li>Aumentam o custo operacional: cada serviço precisa de ser implementado, observado e mantido.</li>
+        </ul>
+
+        <h3>Como desenhar bons limites</h3>
+        <p>Comece pelo domínio do negócio, não pela tecnologia. Agrupe comportamentos e dados que mudam juntos e defina responsabilidades claras. Evite criar um serviço para cada entidade da base de dados: isso aumenta a comunicação entre serviços sem necessariamente reduzir o acoplamento.</p>
+        <p>Quando um serviço precisa dos dados de outro, exponha uma API ou publique eventos com contratos explícitos. Cada serviço deve ser dono dos seus dados; partilhar diretamente a mesma base de dados torna as mudanças mais arriscadas e os limites menos claros.</p>
+
+        <h3>Comunicação e resiliência</h3>
+        <p>Chamadas HTTP podem ser adequadas para operações que precisam de uma resposta imediata. Eventos assíncronos ajudam a propagar acontecimentos, como um pedido confirmado, sem obrigar todos os serviços a responder no mesmo instante. Em ambos os casos, considere timeouts, retries limitados, idempotência e formas de lidar com falhas parciais.</p>
+
+        <h3>Observabilidade desde o início</h3>
+        <p>Logs estruturados, métricas e rastreamento distribuído ajudam a perceber o percurso de uma operação entre serviços. Sem estes sinais, diagnosticar um erro que atravessa várias aplicações torna-se difícil. Automatize também testes de contrato e mantenha práticas consistentes de autenticação e autorização.</p>
+
+        <h3>Quando faz sentido adotar?</h3>
+        <p>Considere microserviços quando existirem necessidades concretas, como partes do produto com ritmos de escala muito diferentes, equipas que precisam de autonomia ou limites de domínio já compreendidos. Se a principal motivação for apenas usar uma tecnologia nova, um monólito modular pode oferecer separação interna com muito menos complexidade operacional.</p>
+
+        <h3>Conclusão</h3>
+        <p>Microserviços são uma ferramenta arquitetural, não um objetivo. Comece com limites claros, avalie os custos de operação e extraia serviços apenas quando houver uma necessidade real. Uma arquitetura simples que a equipa consegue manter é melhor do que uma arquitetura distribuída prematura.</p>
+      `,
+    },
   ]
 
   const post = blogPosts.find(p => p.id === parseInt(id))
