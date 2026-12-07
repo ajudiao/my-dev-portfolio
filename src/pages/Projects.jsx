@@ -66,10 +66,42 @@ function Projects() {
       title: "MwangoleShop",
       description:
         "Uma aplicação de e-commerce moderna, construída para oferecer uma experiência completa de compra, desde a navegação pelos produtos até ao checkout, rastreamento de pedidos e gestão de entregas.",
-      technologies: ["E-commerce"],
+      technologies: [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Axios",
+        "Express",
+        "Stripe",
+        "Cloudinary",
+        "Nodemailer",
+        "PostgreSQL",
+        "Prisma ORM",
+      ],
       category: "fullstack",
       github: "https://github.com/ajudiao/MwangoleShop",
       demo: "https://mwangole-shop.vercel.app/",
+    },
+    {
+      id: 6,
+      title: "PowerFit API",
+      description:
+        "API REST para gerir utilizadores, academias e check-ins, com autenticação, autorização por perfil, validação de localização e testes automatizados.",
+      technologies: [
+        "Node.js",
+        "TypeScript",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma ORM",
+        "Zod",
+        "JWT",
+        "bcrypt",
+        "Vitest",
+        "Supertest",
+        "Docker Compose",
+      ],
+      category: "backend",
+      github: "https://github.com/ajudiao/power_fit_api",
     },
   ];
 

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Github, ExternalLink, ShoppingBag } from 'lucide-react'
+import { Github, ExternalLink, ShoppingBag, Code2 } from 'lucide-react'
 
 function ProjectCard({ project }) {
   return (
@@ -19,7 +19,11 @@ function ProjectCard({ project }) {
           />
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-primary/20 via-dark-700 to-secondary/20 text-primary">
-            <ShoppingBag size={40} aria-hidden="true" />
+            {project.category === "backend" ? (
+              <Code2 size={40} aria-hidden="true" />
+            ) : (
+              <ShoppingBag size={40} aria-hidden="true" />
+            )}
             <span className="text-xl font-bold tracking-wide">{project.title}</span>
           </div>
         )}
